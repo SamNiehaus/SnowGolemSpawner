@@ -1,0 +1,35 @@
+# How often the plugin tries to spawn, in ticks (20 ticks = 1 second).
+interval-ticks: 200
+
+# Chance (0.0 - 1.0) that a player gets one spawn attempt per run.
+# 0.03 every 200 ticks = on average one attempt per player every ~5.5 minutes.
+spawn-chance: 0.03
+
+# Spawn distance from the player, in blocks.
+min-distance: 24
+max-distance: 48
+
+# Population limits. All Snow Golems count, including ones built by players.
+# Max Snow Golems within nearby-radius blocks (horizontal) of the spawn spot.
+max-nearby: 2
+nearby-radius: 80
+# Max Snow Golems in the whole world (loaded chunks only).
+max-per-world: 20
+
+# Chance (0.0 - 1.0) that a spawned Snow Golem has NO pumpkin head.
+no-pumpkin-chance: 0.5
+
+# Biomes where Snow Golems may spawn.
+# Warning: Snow Golems take damage from rain and from hot biomes. Outside these
+# cold biomes (where it snows instead of raining in vanilla) they will melt
+# in the rain, which your other plugins make frequent.
+allowed-biomes:
+  - snowy_plains
+  - ice_spikes
+  - snowy_taiga
+  - snowy_slopes
+  - snowy_beach
+  - grove
+  - frozen_peaks
+  - jagged_peaks
+  - frozen_river

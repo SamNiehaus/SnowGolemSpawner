@@ -1,0 +1,5 @@
+name: SnowGolemSpawner
+version: 1.0.0
+main: com.example.snowgolemspawner.SnowGolemSpawnerPlugin
+api-version: '1.21'
+description: Lets Snow Golems spawn naturally, with strict population limits.
